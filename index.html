@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Spotify - Qr Code</title>
+    <link
+      rel="icon"
+      type="img/png"
+      href="IMG Ordner/Website Icon Ordner/Logo Overlay 1.1.png"
+    />
+    <link rel="stylesheet" href="spotify-qr-code.css" />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+    <script defer src="spotify-qr-code.js"></script>
+  </head>
+  <body>
+    <div id="mainContainerId" class="main-container">
+      <div id="backgroundImgContainerId" class="background-img-container">
+        <img
+          width="1920"
+          height="1080"
+          id="backgroundImgId"
+          src="IMG Ordner/Background IMG Ordner/Banner Overley 1.1.jpg"
+          alt="Hintergrund Bild"
+          class="background-img"
+          loading="eager"
+        />
+      </div>
+      <div id="spotifyImgContainerId" class="spotify-img-container">
+        <img
+          width="1920"
+          height="1080"
+          id="spotifyImgId"
+          src="IMG Ordner/Spotify Icon Ordner/Spotify Banner 1.1.jpg"
+          alt="Spotify Icon"
+          class="spotify-img"
+          loading="eager"
+        />
+      </div>
+      <div id="spotifyMainContainerId" class="spotify-main-container">
+        <div
+          id="spotifyQrCodeContainerId"
+          class="spotify-qr-code-container"
+        ></div>
+        <div id="spotifyIconContainerId" class="spotify-icon-container"></div>
+      </div>
+      <div id="infoSpotifyContainerId" class="info-spotify-container">
+        <p id="infoSpotifyId" class="info-spotify">
+          Besucht meinen<br />
+          Spotify Account<br />
+          lasst dort einen<br />
+          Follow
+        </p>
+      </div>
+    </div>
+  </body>
+</html>
